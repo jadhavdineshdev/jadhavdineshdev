@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>jadhavdineshdev — Project Map README Preview</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: #010409;
+      color: #e6edf3;
+      padding: 24px;
+    }
+    .toolbar {
+      max-width: 920px;
+      margin: 0 auto 20px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .toolbar button {
+      background: #21262d;
+      color: #e6edf3;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 8px 14px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .toolbar button.active { background: #238636; border-color: #2ea043; }
+    .panel {
+      max-width: 920px;
+      margin: 0 auto 36px;
+      padding: 28px;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .panel.dark { background: #0d1117; border: 1px solid #30363d; color: #e6edf3; }
+    .panel.light { background: #ffffff; border: 1px solid #d0d7de; color: #1f2328; }
+    .badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      opacity: 0.65;
+    }
+    .links { font-size: 14px; margin: 2px 0 6px; }
+    .panel.dark .links a { color: #58a6ff; text-decoration: none; }
+    .panel.light .links a { color: #0969da; text-decoration: none; }
+    h3 { margin: 10px 0 2px; font-size: 20px; font-weight: 700; }
+    img.full { width: 100%; height: auto; display: block; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .grid img { width: 100%; height: auto; display: block; }
+    .footer { font-size: 12px; opacity: 0.65; margin-top: 6px; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <strong>@jadhavdineshdev / README.md — Local Preview</strong>
+    <div>
+      <button id="btn-both" class="active" onclick="setMode('both')">Both</button>
+      <button id="btn-dark" onclick="setMode('dark')">Dark</button>
+      <button id="btn-light" onclick="setMode('light')">Light</button>
+    </div>
+  </div>
+  
+    <section class="panel dark">
+      <div class="badge">GitHub Dark Mode Preview</div>
+      <img class="full" src="./assets/dark/project-map.svg" alt="Project Map (dark)"/>
+      <img class="full" src="./assets/dark/language-legend.svg" alt="Language Legend (dark)"/>
+      <div class="links"><a href="https://github.com/jadhavdineshdev" target="_blank" rel="noreferrer">GitHub</a> &middot; <a href="https://dineshjadhav.vercel.app/" target="_blank" rel="noreferrer">Website</a></div>
+      <img class="full" src="./assets/dark/about.svg" alt="The Cartographer (dark)"/>
+      <h3>Up close</h3>
+      <div class="grid">
+        <a href="https://github.com/jadhavdineshdev/Dinesh-Jadhav-PortFolio" target="_blank" rel="noreferrer"><img src="./assets/dark/card-0.svg" alt="Dinesh-Jadhav-PortFolio"/></a>
+        <a href="https://github.com/jadhavdineshdev/BoloSathi" target="_blank" rel="noreferrer"><img src="./assets/dark/card-1.svg" alt="BoloSathi"/></a>
+        <a href="https://github.com/jadhavdineshdev/CuraChain" target="_blank" rel="noreferrer"><img src="./assets/dark/card-2.svg" alt="CuraChain"/></a>
+        <a href="https://github.com/jadhavdineshdev/Matthew-Garcia-Web" target="_blank" rel="noreferrer"><img src="./assets/dark/card-3.svg" alt="Matthew-Garcia-Web"/></a>
+      </div>
+      <img class="full" src="./assets/dark/activity.svg" alt="Expedition Log (dark)"/>
+      <div class="footer">Project Map &middot; drawn live from my public repositories &middot; auto-updated daily via GitHub Actions</div>
+    </section>
+  
+    <section class="panel light">
+      <div class="badge">GitHub Light Mode Preview</div>
+      <img class="full" src="./assets/light/project-map.svg" alt="Project Map (light)"/>
+      <img class="full" src="./assets/light/language-legend.svg" alt="Language Legend (light)"/>
+      <div class="links"><a href="https://github.com/jadhavdineshdev" target="_blank" rel="noreferrer">GitHub</a> &middot; <a href="https://dineshjadhav.vercel.app/" target="_blank" rel="noreferrer">Website</a></div>
+      <img class="full" src="./assets/light/about.svg" alt="The Cartographer (light)"/>
+      <h3>Up close</h3>
+      <div class="grid">
+        <a href="https://github.com/jadhavdineshdev/Dinesh-Jadhav-PortFolio" target="_blank" rel="noreferrer"><img src="./assets/light/card-0.svg" alt="Dinesh-Jadhav-PortFolio"/></a>
+        <a href="https://github.com/jadhavdineshdev/BoloSathi" target="_blank" rel="noreferrer"><img src="./assets/light/card-1.svg" alt="BoloSathi"/></a>
+        <a href="https://github.com/jadhavdineshdev/CuraChain" target="_blank" rel="noreferrer"><img src="./assets/light/card-2.svg" alt="CuraChain"/></a>
+        <a href="https://github.com/jadhavdineshdev/Matthew-Garcia-Web" target="_blank" rel="noreferrer"><img src="./assets/light/card-3.svg" alt="Matthew-Garcia-Web"/></a>
+      </div>
+      <img class="full" src="./assets/light/activity.svg" alt="Expedition Log (light)"/>
+      <div class="footer">Project Map &middot; drawn live from my public repositories &middot; auto-updated daily via GitHub Actions</div>
+    </section>
+  <script>
+    function setMode(m) {
+      document.querySelectorAll('.toolbar button').forEach(b => b.classList.remove('active'));
+      document.getElementById('btn-' + m).classList.add('active');
+      document.querySelector('.panel.dark').classList.toggle('hidden', m === 'light');
+      document.querySelector('.panel.light').classList.toggle('hidden', m === 'dark');
+    }
+  </script>
+</body>
+</html>

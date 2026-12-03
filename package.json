@@ -1,0 +1,13 @@
+{
+  "name": "jadhavdineshdev-profile-readme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Auto-updating Project Map GitHub profile README generator with dual dark/light SVG themes.",
+  "scripts": {
+    "generate": "node scripts/generate.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "username": "jadhavdineshdev",
+  "displayName": "Dinesh Jadhav",
+  "bio": "Frontend Developer | ReactJS | GSAP | JavaScript · “If you can imagine it, I can animate it and build it.”",
+  "mapTitle": "Everything I build, and how it connects",
+  "mapSubtitle": "Size is stars & impact. Lines join projects that share a language or topics.",
+  "website": "https://dineshjadhav.vercel.app/",
+  "featuredRepos": [
+    "Dinesh-Jadhav-PortFolio",
+    "BoloSathi",
+    "CuraChain",
+    "Matthew-Garcia-Web"
+  ],
+  "excludeRepos": [
+    "jadhavdineshdev"
+  ],
+  "maxMapRepos": 16,
+  "autoFetchMissingPreviews": true,
+  "repoOverrides": {
+    "AIOps-Log-Anomaly-CI-CD": {
+      "description": "Automated log anomaly detection and AIOps monitoring integrated into a CI/CD pipeline."
+    }
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/jadhavdineshdev"
+    },
+    {
+      "label": "Website",
+      "url": "https://dineshjadhav.vercel.app/"
+    }
+  ]
+}
