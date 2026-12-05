@@ -230,11 +230,12 @@
   <rect x="465.0" y="133.0" width="13.5" height="13.5" rx="3" fill="#bdd5c3"/>
   <rect x="465.0" y="150.0" width="13.5" height="13.5" rx="3" fill="#82b591"/>
   <rect x="465.0" y="167.0" width="13.5" height="13.5" rx="3" fill="#eae2cf"/>
+  <rect x="465.0" y="184.0" width="13.5" height="13.5" rx="3" fill="#eae2cf"/>
 
   <!-- Right stats -->
   
     <text x="562" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#6d7785" letter-spacing="0.12em">DAYS TRAVELLING</text>
-    <text x="562" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#172033" letter-spacing="-0.02em">2 days</text>
+    <text x="562" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#172033" letter-spacing="-0.02em">0 days</text>
     <text x="562" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#6d7785" letter-spacing="0.12em">LONGEST JOURNEY</text>
     <text x="562" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#172033" letter-spacing="-0.02em">2 days</text>
     <text x="562" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#6d7785" letter-spacing="0.12em">STEPS THIS YEAR</text>
