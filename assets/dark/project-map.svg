@@ -89,9 +89,9 @@
       <animateMotion dur="4.7s" begin="1.55s" repeatCount="indefinite" path="M 450.0 310.0 Q 529.6 323.8 601.6 332.5"/>
       <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.85;1" dur="4.7s" begin="1.55s" repeatCount="indefinite"/>
     </circle>
-    <path class="draw" style="animation-delay:0.22s" pathLength="1" d="M 450.0 310.0 Q 459.3 373.4 467.6 426.9" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.32"/>
+    <path class="draw" style="animation-delay:0.22s" pathLength="1" d="M 450.0 310.0 Q 459.3 373.8 467.8 427.8" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.32"/>
     <circle r="2.1" fill="#58a6ff" opacity="0">
-      <animateMotion dur="5.6s" begin="2.00s" repeatCount="indefinite" path="M 450.0 310.0 Q 459.3 373.4 467.6 426.9"/>
+      <animateMotion dur="5.6s" begin="2.00s" repeatCount="indefinite" path="M 450.0 310.0 Q 459.3 373.8 467.8 427.8"/>
       <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.85;1" dur="5.6s" begin="2.00s" repeatCount="indefinite"/>
     </circle>
     <path class="draw" style="animation-delay:0.28s" pathLength="1" d="M 450.0 310.0 Q 375.8 335.6 308.6 354.9" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.32"/>
@@ -119,25 +119,25 @@
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="3.2s" begin="1.20s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <path class="draw" style="animation-delay:0.53s" pathLength="1" d="M 467.6 426.9 Q 379.5 402.2 308.6 354.9" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
+    <path class="draw" style="animation-delay:0.53s" pathLength="1" d="M 467.8 427.8 Q 379.6 402.7 308.6 354.9" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
     <g>
       <circle r="5.5" fill="#f1d732" opacity="0">
-        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.6 426.9 Q 379.5 402.2 308.6 354.9"/>
+        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.8 427.8 Q 379.6 402.7 308.6 354.9"/>
         <animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;0.12;0.88;1" dur="4.0s" begin="1.55s" repeatCount="indefinite"/>
       </circle>
       <circle r="2.6" fill="#f1d732" opacity="0">
-        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.6 426.9 Q 379.5 402.2 308.6 354.9"/>
+        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.8 427.8 Q 379.6 402.7 308.6 354.9"/>
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="4.0s" begin="1.55s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <path class="draw" style="animation-delay:0.61s" pathLength="1" d="M 467.6 426.9 Q 610.6 332.4 714.1 232.5" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
+    <path class="draw" style="animation-delay:0.61s" pathLength="1" d="M 467.8 427.8 Q 610.7 333.0 714.1 232.5" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
     <g>
       <circle r="5.5" fill="#f1d732" opacity="0">
-        <animateMotion dur="4.7s" begin="1.90s" repeatCount="indefinite" path="M 467.6 426.9 Q 610.6 332.4 714.1 232.5"/>
+        <animateMotion dur="4.7s" begin="1.90s" repeatCount="indefinite" path="M 467.8 427.8 Q 610.7 333.0 714.1 232.5"/>
         <animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;0.12;0.88;1" dur="4.7s" begin="1.90s" repeatCount="indefinite"/>
       </circle>
       <circle r="2.6" fill="#f1d732" opacity="0">
-        <animateMotion dur="4.7s" begin="1.90s" repeatCount="indefinite" path="M 467.6 426.9 Q 610.6 332.4 714.1 232.5"/>
+        <animateMotion dur="4.7s" begin="1.90s" repeatCount="indefinite" path="M 467.8 427.8 Q 610.7 333.0 714.1 232.5"/>
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="4.7s" begin="1.90s" repeatCount="indefinite"/>
       </circle>
     </g>
@@ -197,14 +197,14 @@
         <text x="0" y="59.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#3fb950">● Live · 2026</text>
       </g>
     </g>
-    <g transform="translate(467.6, 426.9)">
+    <g transform="translate(467.8, 427.8)">
       <g class="pop" style="animation-delay:0.32s">
-        <circle class="halo" style="animation-delay:0.80s" cx="0" cy="0" r="35" fill="#f1d732"/>
-        <circle cx="0" cy="0" r="29" fill="#f1d732" stroke="#0d1117" stroke-width="2"/>
-        <rect x="-16.0" y="-16.0" width="32" height="32" rx="7" fill="#dfc31f" opacity="0.55"/>
-        <text x="0" y="5.6" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#161b22" letter-spacing="-0.02em">JS</text>
-        <text x="0" y="45.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">CuraChain</text>
-        <text x="0" y="58.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#3fb950">● Live · 2026</text>
+        <circle class="halo" style="animation-delay:0.80s" cx="0" cy="0" r="36" fill="#f1d732"/>
+        <circle cx="0" cy="0" r="30" fill="#f1d732" stroke="#0d1117" stroke-width="2"/>
+        <rect x="-17.0" y="-17.0" width="34" height="34" rx="7" fill="#dfc31f" opacity="0.55"/>
+        <text x="0" y="5.9" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#161b22" letter-spacing="-0.02em">JS</text>
+        <text x="0" y="46.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">CuraChain</text>
+        <text x="0" y="59.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#3fb950">● Live · 2026</text>
       </g>
     </g>
     <g transform="translate(308.6, 354.9)">
