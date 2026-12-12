@@ -94,20 +94,20 @@
       <animateMotion dur="5.6s" begin="2.00s" repeatCount="indefinite" path="M 450.0 310.0 Q 459.3 373.8 467.8 427.8"/>
       <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.85;1" dur="5.6s" begin="2.00s" repeatCount="indefinite"/>
     </circle>
-    <path class="draw" style="animation-delay:0.28s" pathLength="1" d="M 450.0 310.0 Q 375.8 335.6 308.6 354.9" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.32"/>
+    <path class="draw" style="animation-delay:0.28s" pathLength="1" d="M 450.0 310.0 Q 376.1 336.3 309.3 356.3" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.32"/>
     <circle r="2.1" fill="#58a6ff" opacity="0">
-      <animateMotion dur="6.5s" begin="2.45s" repeatCount="indefinite" path="M 450.0 310.0 Q 375.8 335.6 308.6 354.9"/>
+      <animateMotion dur="6.5s" begin="2.45s" repeatCount="indefinite" path="M 450.0 310.0 Q 376.1 336.3 309.3 356.3"/>
       <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.85;1" dur="6.5s" begin="2.45s" repeatCount="indefinite"/>
     </circle>
-    <path class="draw" style="animation-delay:0.34s" pathLength="1" d="M 450.0 310.0 Q 379.0 285.3 314.7 259.2" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.32"/>
+    <path class="draw" style="animation-delay:0.34s" pathLength="1" d="M 450.0 310.0 Q 378.7 285.5 314.3 259.6" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.32"/>
     <circle r="2.1" fill="#58a6ff" opacity="0">
-      <animateMotion dur="3.8s" begin="2.90s" repeatCount="indefinite" path="M 450.0 310.0 Q 379.0 285.3 314.7 259.2"/>
+      <animateMotion dur="3.8s" begin="2.90s" repeatCount="indefinite" path="M 450.0 310.0 Q 378.7 285.5 314.3 259.6"/>
       <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.15;0.85;1" dur="3.8s" begin="2.90s" repeatCount="indefinite"/>
     </circle>
     <path class="draw" style="animation-delay:0.40s" pathLength="1" d="M 450.0 310.0 Q 588.7 271.3 714.1 232.5" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.16"/>
     <path class="draw" style="animation-delay:0.46s" pathLength="1" d="M 450.0 310.0 Q 530.1 382.5 602.5 444.2" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.16"/>
     <path class="draw" style="animation-delay:0.52s" pathLength="1" d="M 450.0 310.0 Q 311.3 352.7 185.9 387.5" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.16"/>
-    <path class="draw" style="animation-delay:0.58s" pathLength="1" d="M 450.0 310.0 Q 383.2 236.8 322.7 166.8" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.16"/>
+    <path class="draw" style="animation-delay:0.58s" pathLength="1" d="M 450.0 310.0 Q 383.8 236.6 323.9 166.3" fill="none" stroke="#30363d" stroke-width="1.2" opacity="0.16"/>
     <path class="draw" style="animation-delay:0.45s" pathLength="1" d="M 527.5 216.5 Q 580.6 269.5 601.6 332.5" fill="none" stroke="#3178c6" stroke-width="1.45" opacity="0.42"/>
     <g>
       <circle r="5.5" fill="#3178c6" opacity="0">
@@ -119,14 +119,14 @@
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="3.2s" begin="1.20s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <path class="draw" style="animation-delay:0.53s" pathLength="1" d="M 467.8 427.8 Q 379.6 402.7 308.6 354.9" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
+    <path class="draw" style="animation-delay:0.53s" pathLength="1" d="M 467.8 427.8 Q 379.9 403.5 309.3 356.3" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
     <g>
       <circle r="5.5" fill="#f1d732" opacity="0">
-        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.8 427.8 Q 379.6 402.7 308.6 354.9"/>
+        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.8 427.8 Q 379.9 403.5 309.3 356.3"/>
         <animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;0.12;0.88;1" dur="4.0s" begin="1.55s" repeatCount="indefinite"/>
       </circle>
       <circle r="2.6" fill="#f1d732" opacity="0">
-        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.8 427.8 Q 379.6 402.7 308.6 354.9"/>
+        <animateMotion dur="4.0s" begin="1.55s" repeatCount="indefinite" path="M 467.8 427.8 Q 379.9 403.5 309.3 356.3"/>
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="4.0s" begin="1.55s" repeatCount="indefinite"/>
       </circle>
     </g>
@@ -141,36 +141,36 @@
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="4.7s" begin="1.90s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <path class="draw" style="animation-delay:0.69s" pathLength="1" d="M 308.6 354.9 Q 520.0 291.4 714.1 232.5" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
+    <path class="draw" style="animation-delay:0.69s" pathLength="1" d="M 309.3 356.3 Q 520.4 292.2 714.1 232.5" fill="none" stroke="#f1d732" stroke-width="1.45" opacity="0.42"/>
     <g>
       <circle r="5.5" fill="#f1d732" opacity="0">
-        <animateMotion dur="5.5s" begin="2.25s" repeatCount="indefinite" path="M 308.6 354.9 Q 520.0 291.4 714.1 232.5"/>
+        <animateMotion dur="5.5s" begin="2.25s" repeatCount="indefinite" path="M 309.3 356.3 Q 520.4 292.2 714.1 232.5"/>
         <animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;0.12;0.88;1" dur="5.5s" begin="2.25s" repeatCount="indefinite"/>
       </circle>
       <circle r="2.6" fill="#f1d732" opacity="0">
-        <animateMotion dur="5.5s" begin="2.25s" repeatCount="indefinite" path="M 308.6 354.9 Q 520.0 291.4 714.1 232.5"/>
+        <animateMotion dur="5.5s" begin="2.25s" repeatCount="indefinite" path="M 309.3 356.3 Q 520.4 292.2 714.1 232.5"/>
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="5.5s" begin="2.25s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <path class="draw" style="animation-delay:0.77s" pathLength="1" d="M 314.7 259.2 Q 459.8 357.6 602.5 444.2" fill="none" stroke="#e34c26" stroke-width="1.45" opacity="0.42"/>
+    <path class="draw" style="animation-delay:0.77s" pathLength="1" d="M 314.3 259.6 Q 459.6 357.8 602.5 444.2" fill="none" stroke="#e34c26" stroke-width="1.45" opacity="0.42"/>
     <g>
       <circle r="5.5" fill="#e34c26" opacity="0">
-        <animateMotion dur="6.2s" begin="2.60s" repeatCount="indefinite" path="M 314.7 259.2 Q 459.8 357.6 602.5 444.2"/>
+        <animateMotion dur="6.2s" begin="2.60s" repeatCount="indefinite" path="M 314.3 259.6 Q 459.6 357.8 602.5 444.2"/>
         <animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;0.12;0.88;1" dur="6.2s" begin="2.60s" repeatCount="indefinite"/>
       </circle>
       <circle r="2.6" fill="#e34c26" opacity="0">
-        <animateMotion dur="6.2s" begin="2.60s" repeatCount="indefinite" path="M 314.7 259.2 Q 459.8 357.6 602.5 444.2"/>
+        <animateMotion dur="6.2s" begin="2.60s" repeatCount="indefinite" path="M 314.3 259.6 Q 459.6 357.8 602.5 444.2"/>
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="6.2s" begin="2.60s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <path class="draw" style="animation-delay:0.85s" pathLength="1" d="M 185.9 387.5 Q 226.9 272.6 322.7 166.8" fill="none" stroke="#7952b3" stroke-width="1.45" opacity="0.42"/>
+    <path class="draw" style="animation-delay:0.85s" pathLength="1" d="M 185.9 387.5 Q 227.6 272.3 323.9 166.3" fill="none" stroke="#7952b3" stroke-width="1.45" opacity="0.42"/>
     <g>
       <circle r="5.5" fill="#7952b3" opacity="0">
-        <animateMotion dur="3.2s" begin="2.95s" repeatCount="indefinite" path="M 185.9 387.5 Q 226.9 272.6 322.7 166.8"/>
+        <animateMotion dur="3.2s" begin="2.95s" repeatCount="indefinite" path="M 185.9 387.5 Q 227.6 272.3 323.9 166.3"/>
         <animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;0.12;0.88;1" dur="3.2s" begin="2.95s" repeatCount="indefinite"/>
       </circle>
       <circle r="2.6" fill="#7952b3" opacity="0">
-        <animateMotion dur="3.2s" begin="2.95s" repeatCount="indefinite" path="M 185.9 387.5 Q 226.9 272.6 322.7 166.8"/>
+        <animateMotion dur="3.2s" begin="2.95s" repeatCount="indefinite" path="M 185.9 387.5 Q 227.6 272.3 323.9 166.3"/>
         <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="3.2s" begin="2.95s" repeatCount="indefinite"/>
       </circle>
     </g>
@@ -207,7 +207,7 @@
         <text x="0" y="59.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#3fb950">● Live · 2026</text>
       </g>
     </g>
-    <g transform="translate(308.6, 354.9)">
+    <g transform="translate(309.3, 356.3)">
       <g class="pop" style="animation-delay:0.39s">
         <circle class="halo" style="animation-delay:1.20s" cx="0" cy="0" r="29" fill="#f1d732"/>
         <circle cx="0" cy="0" r="23" fill="#f1d732" stroke="#0d1117" stroke-width="2"/>
@@ -217,14 +217,14 @@
         <text x="0" y="52.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#3fb950">● Live · 2026</text>
       </g>
     </g>
-    <g transform="translate(314.7, 259.2)">
+    <g transform="translate(314.3, 259.6)">
       <g class="pop" style="animation-delay:0.46s">
-        <circle class="halo" style="animation-delay:1.60s" cx="0" cy="0" r="33" fill="#e34c26"/>
-        <circle cx="0" cy="0" r="27" fill="#e34c26" stroke="#0d1117" stroke-width="2"/>
-        <rect x="-15.0" y="-15.0" width="30" height="30" rx="7" fill="#c93e1b" opacity="0.55"/>
+        <circle class="halo" style="animation-delay:1.60s" cx="0" cy="0" r="34" fill="#e34c26"/>
+        <circle cx="0" cy="0" r="28" fill="#e34c26" stroke="#0d1117" stroke-width="2"/>
+        <rect x="-15.5" y="-15.5" width="31" height="31" rx="7" fill="#c93e1b" opacity="0.55"/>
         <text x="0" y="3.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff" letter-spacing="-0.02em">HTML</text>
-        <text x="0" y="43.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">Matthew-Garcia-Web</text>
-        <text x="0" y="56.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#3fb950">● Live · 2024</text>
+        <text x="0" y="44.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#f0f6fc">Matthew-Garcia-Web</text>
+        <text x="0" y="57.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#3fb950">● Live · 2024</text>
       </g>
     </g>
     <g transform="translate(714.1, 232.5)">
@@ -257,7 +257,7 @@
         <text x="0" y="49.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#6e7681">★ 0</text>
       </g>
     </g>
-    <g transform="translate(322.7, 166.8)">
+    <g transform="translate(323.9, 166.3)">
       <g class="pop" style="animation-delay:0.74s">
         <circle class="halo" style="animation-delay:3.20s" cx="0" cy="0" r="26" fill="#7952b3"/>
         <circle cx="0" cy="0" r="20" fill="#7952b3" stroke="#0d1117" stroke-width="2"/>
